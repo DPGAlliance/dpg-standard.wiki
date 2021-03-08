@@ -6,19 +6,21 @@ The Digital Public Goods Standard is a set of specifications and guidelines desi
 
 The DPG Standard establishes a baseline that must be met in order to earn recognition as a digital public good by the Digital Public Goods Alliance (DPGA) and the broader community. The DPG Standard itself is an open project and therefore open to contribution. With that, the DPGA supports the 5 Core Principle of OpenStand in the development of the DPG Standard. We invite anyone who uses and benefits from the DPG Standard to join our growing list of endorsers. 
 
-## Issues and PRs
+## Changes proposed for version 2
 * [[Proposal] Retrofit the standards for Open Data, Open Standards #59](https://github.com/DPGAlliance/DPG-Standard/issues/59)
 * [[Proposal] Retrofitting the standard for an open AI audience #58](https://github.com/DPGAlliance/DPG-Standard/issues/58)
 * [[Proposal] Sharpening the "Goods" language in the Standard #57](https://github.com/DPGAlliance/DPG-Standard/issues/57)
 * [[Proposal] DPG reference catalog for standards #56](https://github.com/DPGAlliance/DPG-Standard/issues/56)
 
-## Announcements
+## Latest Announcements
 
 ### March 10, 2021 - The version 2 workspace wiki is launched 
 Version 2 of the DPG standard will be developed in a seperate [wiki workspace](https://github.com/DPGAlliance/DPG-Standard/wiki/DPG-Standard-Version-2/) ensuring full transpaencie to the prosess. 
 
 ### March 3, 2021 - Work on version 2 initiated
 DPGA secreteriat has initiated the development of version 2 of the DPG standard. 
+
+[See all annoncements.](https://github.com/DPGAlliance/DPG-Standard/wiki/Announcements-DPG-standard-version-2)
 
 ## Timeline 
 - TBA 
