@@ -26,6 +26,7 @@ DPGA secreteriat has initiated the development of version 2 of the DPG standard.
 - TBA 
 
 ## Feedback
+- TBA
 
 ## Link to relevant documents
 * [Digital Public Goods Standard Governance](https://github.com/DPGAlliance/DPG-Standard/blob/master/governance.md)
