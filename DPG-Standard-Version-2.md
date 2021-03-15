@@ -14,7 +14,7 @@ The DPG Standard establishes a baseline that must be met in order to earn recogn
 
 ## Latest Announcements
 
-### March 10, 2021 - The version 2 workspace wiki is launched 
+### March 20, 2021 - The version 2 workspace wiki is launched 
 Version 2 of the DPG standard will be developed in a seperate [wiki workspace](https://github.com/DPGAlliance/DPG-Standard/wiki/DPG-Standard-Version-2/) ensuring full transpaencie to the prosess. 
 
 ### March 3, 2021 - Work on version 2 initiated
@@ -23,6 +23,8 @@ DPGA secreteriat has initiated the development of version 2 of the DPG standard.
 [See all annoncements.](https://github.com/DPGAlliance/DPG-Standard/wiki/Announcements-DPG-standard-version-2)
 
 ## Timeline 
+The timeline is under development and will be updated incrementally.
+
 ![Illustration showing timeline for v2](https://resources.digitalpublicgoods.net/wp-content/uploads/2021/03/Skjermbilde-2021-03-15-kl.-13.05.13.png) 
 
 ## Feedback
