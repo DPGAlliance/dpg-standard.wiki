@@ -23,7 +23,7 @@ DPGA secreteriat has initiated the development of version 2 of the DPG standard.
 [See all annoncements.](https://github.com/DPGAlliance/DPG-Standard/wiki/Announcements-DPG-standard-version-2)
 
 ## Timeline 
-- TBA 
+![Illustration showing timeline for v2](https://resources.digitalpublicgoods.net/wp-content/uploads/2021/03/Skjermbilde-2021-03-15-kl.-13.05.13.png) 
 
 ## Feedback
 - TBA
