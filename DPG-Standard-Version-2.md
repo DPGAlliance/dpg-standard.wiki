@@ -28,7 +28,7 @@ The timeline is under development and will be updated incrementally.
 ![Illustration showing timeline for v2](https://resources.digitalpublicgoods.net/wp-content/uploads/2021/03/Skjermbilde-2021-03-15-kl.-13.05.13.png) 
 
 ## Feedback
-This prosess will open for input thruouht the entier duration of the version 2 work period. Users can comment and add issues regarding the prosess in general or spesific parts of the version 2. 
+This prosess will open for input thruouht the entier duration of the version 2 work period. Users can give input and comment by add [issues](https://github.com/DPGAlliance/DPG-Standard/issues) regarding the prosess in general or spesific parts of the version 2. 
 
 We will hold webinards and announce spesific community input periods for some significant topics reflected in the timeline. After the final draft of version 2 is finalized there will be a community input period of 3 weeks.  
 
