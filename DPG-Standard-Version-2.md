@@ -23,9 +23,9 @@ DPGA secreteriat has initiated the development of version 2 of the DPG standard.
 [See all annoncements.](https://github.com/DPGAlliance/DPG-Standard/wiki/Announcements-DPG-standard-version-2)
 
 ## Timeline 
-The timeline is under development and will be updated incrementally.
+The timeline is under development and will be updated as the work is initiated.
 
-![Illustration showing timeline for v2](https://resources.digitalpublicgoods.net/wp-content/uploads/2021/03/Skjermbilde-2021-03-15-kl.-13.05.13.png) 
+![Illustration showing timeline for v2](https://resources.digitalpublicgoods.net/wp-content/uploads/2021/03/Skjermbilde-2021-03-19-kl.-15.06.56.png) 
 
 ## Feedback
 This prosess will open for input thruouht the entier duration of the version 2 work period. Users can give input and comment by add [issues](https://github.com/DPGAlliance/DPG-Standard/issues) regarding the prosess in general or spesific parts of the version 2. 
