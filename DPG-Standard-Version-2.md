@@ -20,7 +20,7 @@ Version 2 of the DPG standard will be developed in a separate [wiki workspace](h
 ### March 3, 2021 - Work on Version 2 initiated
 DPGA Secretariat initiated development of version 2 of the DPG standard. 
 
-[See all annonucements.](https://github.com/DPGAlliance/DPG-Standard/wiki/Announcements-DPG-standard-version-2)
+[See all announcements.](https://github.com/DPGAlliance/DPG-Standard/wiki/Announcements-DPG-standard-version-2)
 
 ## Timeline 
 The timeline is under development and will be updated once further work commences.
